@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.venv/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+CACHEDIR.TAG
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Windows metadata
+*Zone.Identifier*
